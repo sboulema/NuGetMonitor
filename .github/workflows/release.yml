@@ -95,6 +95,8 @@ jobs:
     name: 🚀 Publish to Marketplace
     needs: build
     runs-on: windows-latest
+    permissions:
+      id-token: write   # OIDC trusted publishing to the Marketplace
     steps:
       - name: Download artifact
         uses: actions/download-artifact@v8
